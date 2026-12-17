@@ -67,7 +67,7 @@ Public records and automation resources that describe CRN Cloud releases, data c
 | Repository | Description |
 |---|---|
 | [`cloud-datasets`](https://github.com/ASAP-CRN/cloud-datasets) | Versioned CRN Cloud Dataset summary |
-| [`cloud-releases`](https://github.com/ASAP-CRN/cloud-releases) | Versioned CRN Cloud release summary |
+| [`cloud-releases`](https://github.com/ASAP-CRN/cloud-releases) | Versioned CRN Cloud Release summary |
 | [`cloud-collections`](https://github.com/ASAP-CRN/cloud-collections) | Versioned CRN Cloud data Collections summary |
 
 
@@ -85,12 +85,16 @@ Public records and automation resources that describe CRN Cloud releases, data c
 |---|---|
 | [`pmdbs-sc-rnaseq-wf`](https://github.com/ASAP-CRN/pmdbs-sc-rnaseq-wf) | PMDBS single-cell RNA-seq curation workflow |
 | [`bulk-rnaseq-wf`](https://github.com/ASAP-CRN/bulk-rnaseq-wf) | Bulk RNA-seq curation workflow |
+| [`sc-atacseq-wf`](https://github.com/ASAP-CRN/split-pipe-wf) | sc/sn ATAC sequencing data data processing workflow |
+| [`sc-multiome-wf`](https://github.com/ASAP-CRN/sc-multiome-wf) | Paired sc/sn RNA and ATAC data processing workflow |
 | [`spatial-transcriptomics-wf`](https://github.com/ASAP-CRN/spatial-transcriptomics-wf) | Spatial transcriptomics harmonization workflow |
+| [`spatial-sc-rnaseq-integration-wf`](https://github.com/ASAP-CRN/spatial-sc-rnaseq-integration-wf) | Spatial devonvolution using scRNA-seq data workflow |
+| [`split-pipe-wf`](https://github.com/ASAP-CRN/split-pipe-wf) | Parse Biosciences Evercode WT sc/sn RNA-seq data processing workflow |
 | [`wf-common`](https://github.com/ASAP-CRN/wf-common) | Shared WDL tasks, utilities, and workflow components |
 
 ---
 
-## Tools
+## ASAP Tools
 
 ![Type](https://img.shields.io/badge/Type-Tools-34495E?style=flat-square)
 ![Use](https://img.shields.io/badge/Use-Validation%20%26%20Utilities-16A085?style=flat-square)
@@ -99,7 +103,6 @@ Reusable and operational tools that support CRN Cloud workflows, metadata valida
 
 | Repository | Description |
 |---|---|
-| [`crn-utils`](https://github.com/ASAP-CRN/crn-utils) | Utility functions used across CRN Cloud workflows and resources |
 | [`crn-meta-validate`](https://github.com/ASAP-CRN/crn-meta-validate) | Streamlit app for validating CRN metadata against expected formats and schemas |
 | [`cloud-orchestration`](https://github.com/ASAP-CRN/cloud-orchestration) | Workflows and automation for coordinating CRN Cloud release provenance archive |
 ---
@@ -116,8 +119,10 @@ Scientific outputs, workflow methods, release records, and public provenance are
 
 | Repository | Description |
 |---|---|
-| `asap-crn-cloud-release-resources` | Internal release-resource management |
-| `asap-crn-cloud-dataset-metadata` | Internal dataset metadata operations |
+| [`asap-crn-cloud-dataset-metadata`](https://github.com/ASAP-CRN/asap-crn-cloud-dataset-metadata) | Internal dataset metadata operations, release resources and utilities |
+The following two repos were merged into `asap-crn-cloud-dataset-metadata`:
+* [asap-crn-cloud-release-resources](https://github.com/ASAP-CRN/asap-crn-cloud-release-resources) -- merged January, 2026
+* [crn-utils](https://github.com/ASAP-CRN/crn-utils) -- merged July, 2026
 
 ---
 
@@ -129,5 +134,5 @@ Scientific outputs, workflow methods, release records, and public provenance are
 | Run example analyses | [ASAP CRN Learning Lab](https://asap-crn.github.io/asap-crn-learning-lab/) |
 | Understand data releases | [`cloud-releases`](https://github.com/ASAP-CRN/cloud-releases) |
 | Inspect data collections | [`cloud-collections`](https://github.com/ASAP-CRN/cloud-collections) |
-| Review curation workflows | [`pmdbs-sc-rnaseq-wf`](https://github.com/ASAP-CRN/pmdbs-sc-rnaseq-wf) and [`pmdbs-bulk-rnaseq-wf`](https://github.com/ASAP-CRN/pmdbs-bulk-rnaseq-wf) |
-| Explore validation and utility tools | [`crn-utils`](https://github.com/ASAP-CRN/crn-utils) and [`crn-meta-validate`](https://github.com/ASAP-CRN/crn-meta-validate) |
+| Review curation workflows | [Analysis Pipeline Workflows](#analysis-pipeline-workflows) |
+| Explore ASAP tools | [ASAP Tools](#asap-tools) |
